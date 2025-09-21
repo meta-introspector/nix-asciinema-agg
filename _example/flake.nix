@@ -3,7 +3,7 @@
     agg.url = github:a-h/nix-asciinema-agg;
     # For local development, use this instead.
     #agg.url = "path:../";
-    flake-utils.url = "github:numtide/flake-utils";
+    flake-utils.url = "github:meta-introspector/flake-utils?ref=feature/CRQ-016-nixify";
     flake-utils.inputs.nixpkgs.follows = "nixpkgs";
   };
 
